@@ -1,5 +1,5 @@
 [project]
-name = "renderdoc-mcp"
+name = "iflow-mcp_halby24-renderdocmcp"
 version = "1.0.0"
 description = "MCP server for RenderDoc graphics debugging"
 readme = "README.md"
